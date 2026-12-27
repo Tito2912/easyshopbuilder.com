@@ -488,17 +488,15 @@ pre {
 }
 
 .btn.cta {
-  /* CTAs are links: keep them discreet (not button-like) but visible. */
-  padding: 0;
-  border: 0;
-  border-radius: 0;
-  background: transparent;
-  color: var(--accent2);
+  /* Main offer links: real, clearly visible buttons. */
+  display: inline-block;
+  padding: 11px 18px;
+  border: 1px solid var(--accent2);
+  border-radius: 10px;
+  background: var(--accent2);
+  color: #fff;
   font-weight: 650;
-  text-decoration: underline;
-  text-underline-offset: 4px;
-  text-decoration-thickness: 2px;
-  text-decoration-color: color-mix(in srgb, var(--accent) 65%, transparent);
+  text-decoration: none;
 }
 
 .btn-primary {
@@ -523,10 +521,31 @@ pre {
   font-size: 16px;
 }
 
-.btn.cta:hover,
+.btn.cta:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+
 .btn.ghost:hover {
   background: transparent;
   text-decoration-color: currentColor;
+}
+
+/* Small screens: no sideways scrolling, wide tables scroll inside their own box. */
+.article .grid > *,
+.stack > * {
+  min-width: 0;
+}
+
+.hero-media {
+  margin: 0;
+}
+
+.article table {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
 }
 
 .btn.cta:active,

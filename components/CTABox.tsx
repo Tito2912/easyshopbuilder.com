@@ -1,5 +1,3 @@
-import Link from 'next/link';
-
 export function CTABox({
   title,
   body,
@@ -15,7 +13,7 @@ export function CTABox({
     <section className="cta" aria-label="Call to action">
       <strong>{title}</strong>
       <p className="muted" style={{ margin: '6px 0 12px' }}>{body}</p>
-      <Link className="kbd" href={buttonHref}>{buttonLabel}</Link>
+      <a className="btn cta" href={buttonHref} rel="nofollow sponsored noopener noreferrer" target="_blank">{buttonLabel}</a>
     </section>
   );
 }
