@@ -4,7 +4,7 @@ export const SITE = {
   brandName: 'EasyShopBuilder',
   productName: 'EasyShopBuilder',
   ga4Id: 'G-9SRRTG6649',
-  affiliateUrl: 'https://shopify.pxf.io/6yLX0r',
+  affiliateUrl: 'https://shopify.pxf.io/DWvMPq',
   companyName: 'E-Com Shop',
   companyAddress: '60 rue François 1er, 75008 PARIS',
   companyId: 'SIREN 934934308',
