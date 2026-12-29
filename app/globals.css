@@ -618,9 +618,20 @@ pre {
 }
 
 .cookie-actions {
-  display: flex;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  flex-shrink: 0;
   gap: 10px;
-  flex-wrap: wrap;
+}
+
+.cookie-actions button {
+  min-height: 44px;
+  overflow-wrap: anywhere;
+}
+
+.cookie-actions button:focus-visible {
+  outline: 2px solid var(--accent2);
+  outline-offset: 3px;
 }
 
 .cookie-banner.hidden {
@@ -631,15 +642,6 @@ pre {
   .cookie-banner {
     flex-direction: column;
     align-items: stretch;
-  }
-
-  .cookie-actions {
-    width: 100%;
-    justify-content: flex-end;
-  }
-
-  .cookie-actions button {
-    flex: 1;
   }
 }
 
